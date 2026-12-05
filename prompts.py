@@ -32,8 +32,14 @@ Règles :
 - Juge l'affirmation dans le SENS que {speaker} lui donne clairement, vu ce qui a été dit juste avant (la question posée, le
   sujet), la phrase entière et ce qui suit, pas dans un
   sens littéral ou technique qu'il ne lui donne pas : une formule (« je n'ai jamais… », « au bord de la faillite »)
-  se vérifie pour ce qu'elle veut dire. Si ce sens est exact mais que la lettre est fausse (ou l'inverse), c'est
-  "mixte". Écris dans "meant" le sens que tu as jugé. Exemple : « Personne ne parle jamais des agriculteurs », dit en
+  se vérifie pour ce qu'elle veut dire. Quand la lettre n'est qu'une façon courante de dire ce sens (raccourci d'usage,
+  grandeur nommée comme on la nomme d'habitude, figure de style, mot absolu qui ne sert qu'à insister comme
+  « absolument » ou « partout », lapsus ou erreur de transcription évidents), juge ce sens seul : l'écart avec la lettre
+  se dit dans l'explication et ne baisse pas le verdict. Un mot à peine trop fort pour un fait presque atteint (« voté à
+  l'unanimité » quand trois élus sur quarante ont voté contre) donne "plutot_vrai". Mais quand un mot précis de {speaker}
+  affirme lui-même un autre fait que le vrai (« condamné » pour une mise en examen, « première région industrielle »
+  pour la troisième), l'auditeur retient ce fait : le verdict est au mieux "mixte", même si le sens général est exact.
+  Une affirmation exacte à la lettre mais trompeuse est aussi "mixte". Écris dans "meant" le sens que tu as jugé. Exemple : « Personne ne parle jamais des agriculteurs », dit en
   plein débat et suivi de « vous, vous n'en parlez pas », veut dire « on n'en parle pas dans ce débat » ; juger qu'on
   en parle ailleurs, c'est juger un sens qu'il ne lui donne pas.
 - Deux mesures d'un même chiffre : si les sources en donnent deux (avec ou sans un poste exceptionnel comme un plan de
