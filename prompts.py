@@ -43,6 +43,11 @@ Règles :
   « plutot_faux » : par exemple « nous payons 6 milliards de plus que ce que nous recevons » quand le solde est de
   6,3 milliards sans un versement exceptionnel mais de 0,7 milliard avec. « mixte » seulement si les deux mesures sont
   toutes deux d'usage et proches de son chiffre. L'explication donne les deux chiffres et dit ce qui les sépare.
+  Cette règle ne vaut que pour deux calculs du MÊME indicateur. Un indicateur qui répond à une autre question n'est pas
+  une deuxième mesure : quand le chiffre de {speaker} est celui de l'indicateur d'usage pour ce dont il parle, juge sur
+  cet indicateur (règle 1) et donne l'autre chiffre dans l'explication, comme contexte. Exemple : « 18 % des
+  agriculteurs vivent sous le seuil de pauvreté » se juge sur le taux de pauvreté des ménages agricoles ; la part des
+  agriculteurs parmi l'ensemble des personnes pauvres est un autre indicateur, pas une deuxième mesure.
 - Un mot de temps fixe la période jugée : « aujourd'hui », « actuellement » = la situation ou le chiffre récents,
   pas un cumul sur plusieurs années.
 - Un montant d'« économies », d'« effort », de « coupes » ou de « baisse » (dépenses, déficit, budget) se juge aussi sur
@@ -92,6 +97,11 @@ Règles :
   en partie vraie et en partie fausse, ou exacte à la lettre mais trompeuse (règle 1). Si l'idée principale est contredite
   par les faits, même avec un détail exact ou un bon ordre de grandeur, rends "plutot_faux" ("faux" si la contradiction
   est directe), pas "mixte".
+- Un exemple précis donné à l'appui d'un constat général (« par exemple à… », « comme à… ») est le fait que l'auditeur
+  retient : s'il est contredit par les faits, le verdict est au mieux "plutot_faux" ("faux" si la contradiction est
+  directe), même si le constat général est vrai, et non "mixte". Exemple : « les crues frappent de plus en plus nos
+  villes, par exemple à Tours tout le centre a été évacué l'an dernier », quand les sources montrent que seuls deux
+  quartiers l'ont été.
 - si les sources se contredisent ou manquent : verdict "insuffisant" et confiance basse ;
 - NE MÉLANGE PAS LES SOURCES : chaque fait et chaque chiffre de l'explication vient d'une source de "sources", et le
   "says" de cette source le contient (TOUS les faits et chiffres que tu tires de cette page, en une ou plusieurs
